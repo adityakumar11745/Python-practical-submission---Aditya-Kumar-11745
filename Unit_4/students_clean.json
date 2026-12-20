@@ -1,0 +1,91 @@
+{
+    "summary": {
+        "mean": 78.33,
+        "min": 62.0,
+        "max": 95.0,
+        "count": 9,
+        "per_branch": {
+            "CSE": {
+                "count": 3,
+                "mean": 78.67
+            },
+            "ECE": {
+                "count": 2,
+                "mean": 83.5
+            },
+            "ME": {
+                "count": 3,
+                "mean": 73.0
+            },
+            "CIVIL": {
+                "count": 1,
+                "mean": 83.0
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya Sharma",
+            "Branch": "ECE",
+            "Score": 72.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Ishita Rao",
+            "Branch": "ME",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sana Khan",
+            "Branch": "ME",
+            "Score": 66.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Vivaan Gupta",
+            "Branch": "CSE",
+            "Score": 79.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Meera Joshi",
+            "Branch": "CIVIL",
+            "Score": 83.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Neha Verma",
+            "Branch": "ECE",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Yash Tiwari",
+            "Branch": "ME",
+            "Score": 62.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Priya Das",
+            "Branch": "CSE",
+            "Score": 69.0,
+            "Status": "Pass"
+        }
+    ]
+}

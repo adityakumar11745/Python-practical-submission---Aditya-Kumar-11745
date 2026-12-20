@@ -1,0 +1,20 @@
+=============================================
+        SERVER LOG ANALYSIS REPORT
+=============================================
+Total lines      : 21
+Total words      : 158
+Total characters : 1249
+
+Severity level counts
+-------------------------
+INFO      : 14
+WARNING   : 4
+ERROR     : 3
+
+Top 5 most frequent words
+-------------------------
+1. server          6
+2. user            6
+3. on              4
+4. database        4
+5. connection      4
